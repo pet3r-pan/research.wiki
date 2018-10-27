@@ -28,15 +28,7 @@ Round robin staking design: https://github.com/Meta-tx/Harbour-MVP/issues/14
 
 Meta txes are supposed to be submitted to the network immediately by relayers. It'd be however possible to delay their execution, and make it conditional, e.g. on time, state or events. This could allow "automating" actions like revealing votes and bids, or claiming rewards, etc.
 
-There are two main questions however:
-
-Whether they can be added to the meta tx standard, with an acceptable complexity overhead. It'd be amazing to have insight from @kosecki123 or @lsaether on this.
-
-Whether it's desirable to add them to this standard, or they should rather be a different standard.
-
 Conditional execution: https://github.com/Meta-tx/Harbour-MVP/issues/11
-
-- Karl F. Suggested we read the truebit paper
 
 **Relayer rewards**
 
